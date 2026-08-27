@@ -140,9 +140,9 @@ Cloud Computing · Computer Security · Compilers
 
 # 📫 Connect With Me
 
-💼 LinkedIn: [Vishnu Vardhan Gorugantham](https://www.linkedin.com/in/vishnu-vardhan-gorugantham/)
+💼 LinkedIn: [Gorugantham Vishnu Vardhan](https://www.linkedin.com/in/vishnu-vardhan-gorugantham/)
 📧 Email: [goruganthamvishnuvardhan2004@gmail.com](mailto:goruganthamvishnuvardhan2004@gmail.com)
-💻 GitHub: [vishnu2004](https://github.com/vishnu2004)
+💻 GitHub: [vishnuv2004](https://github.com/vishnuv2004)
 
 ---
 
