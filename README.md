@@ -148,7 +148,7 @@ Cloud Computing · Computer Security · Compilers
 
 # 📄 Resume
 
-My complete professional resume will be available here.
+📄 [View My Complete Resume](./GoruganthamVishnuVardhan_Resume.pdf)
 
 ---
 
